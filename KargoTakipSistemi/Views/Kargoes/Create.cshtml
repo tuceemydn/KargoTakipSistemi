@@ -1,0 +1,60 @@
+@model KargoTakipSistemi.Models.Kargo
+
+@{
+    ViewData["Title"] = "Create";
+}
+
+<h1>Create</h1>
+
+<h4>Kargo</h4>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form asp-action="Create">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+            <div class="form-group">
+                <label asp-for="TakipNumarasi" class="control-label"></label>
+                <input asp-for="TakipNumarasi" class="form-control" />
+                <span asp-validation-for="TakipNumarasi" class="text-danger"></span>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="Gonderici" class="control-label"></label>
+                <input asp-for="Gonderici" class="form-control" />
+                <span asp-validation-for="Gonderici" class="text-danger"></span>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="Alici" class="control-label"></label>
+                <input asp-for="Alici" class="form-control" />
+                <span asp-validation-for="Alici" class="text-danger"></span>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="SubeId" class="control-label"></label>
+                <input asp-for="SubeId" class="form-control" />
+                <span asp-validation-for="SubeId" class="text-danger"></span>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="Sube" class="control-label"></label>
+                <input asp-for="Sube" class="form-control" />
+                <span asp-validation-for="Sube" class="text-danger"></span>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="DurumKayitlari" class="control-label"></label>
+                <input asp-for="DurumKayitlari" class="form-control" />
+                <span asp-validation-for="DurumKayitlari" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <input type="submit" value="Create" class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+</div>
+
+<div>
+    <a asp-action="Index">Back to List</a>
+</div>

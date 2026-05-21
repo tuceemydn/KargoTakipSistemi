@@ -1,0 +1,48 @@
+﻿@{
+    ViewData["Title"] = "Ana Sayfa";
+}
+
+<div class="container mt-4">
+    <div class="p-5 mb-4 bg-white rounded-3 shadow-sm border-start border-warning border-5">
+        <div class="container-fluid py-3">
+            <h1 class="display-5 fw-bold text-dark">Kargo Takip Otomasyonu</h1>
+            <p class="col-md-8 fs-5 text-muted">Şubeleri, kargo kayıtlarını ve anlık transfer hareketlerini tek bir ekran üzerinden kolayca yönetebileceğiniz merkezi lojistik yönetim paneline hoş geldiniz.</p>
+            <a asp-controller="Kargoes" asp-action="Index" class="btn btn-warning btn-lg fw-bold shadow-sm text-dark">Kargoları Listele</a>
+        </div>
+    </div>
+
+    <div class="row g-4 mt-2">
+        <div class="col-md-4">
+            <div class="card h-100 border-0 shadow-sm text-center p-3 bg-white">
+                <div class="card-body">
+                    <div class="fs-1 mb-2">🏢</div>
+                    <h5 class="card-title fw-bold text-dark">Şube Yönetimi</h5>
+                    <p class="card-text text-muted">Sistemdeki aktif dağıtım ve transfer merkezlerini görüntüleyin veya yeni şube ekleyin.</p>
+                    <a asp-controller="Subes" asp-action="Index" class="btn btn-outline-dark btn-sm rounded-pill px-4 mt-2">Şubelere Git</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card h-100 border-0 shadow-sm text-center p-3 bg-white">
+                <div class="card-body">
+                    <div class="fs-1 mb-2">📦</div>
+                    <h5 class="card-title fw-bold text-dark">Kargo İşlemleri</h5>
+                    <p class="card-text text-muted">Gönderici, alıcı ve takip numarası bilgilerini yönetin, yeni kargolar tanımlayın.</p>
+                    <a asp-controller="Kargoes" asp-action="Index" class="btn btn-outline-dark btn-sm rounded-pill px-4 mt-2">Kargolara Git</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card h-100 border-0 shadow-sm text-center p-3 bg-white">
+                <div class="card-body">
+                    <div class="fs-1 mb-2">⏱️</div>
+                    <h5 class="card-title fw-bold text-dark">Anlık Durum Takibi</h5>
+                    <p class="card-text text-muted">Kargoların hangi şubede olduğunu, kurye dağıtım ve teslimat durumlarını adım adım işleyin.</p>
+                    <a asp-controller="DurumKayitis" asp-action="Index" class="btn btn-outline-dark btn-sm rounded-pill px-4 mt-2">Durumlara Git</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
